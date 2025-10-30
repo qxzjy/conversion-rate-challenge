@@ -18,12 +18,12 @@ We're going to try out and compare models to determine which will be the most ef
 
 | Name | Description |
 |:-|:-|
-| <ins>_00_eda.ipynb_</ins> | Basic exploration of the dataset |
-| <ins>_01_baseline.ipynb_</ins> | Baseline (Logistic Regression model) |
-| <ins>_02_lr.ipynb_</ins> | Logistic Regression model |
-| <ins>_03_rfc.ipynb_</ins> | Random Forest Classifier model |
-| <ins>_04_xgbc.ipynb_</ins> | XGBoost Classifier model |
-| <ins>_05_performance_assessment.ipynb_</ins> | Comparison of models |
+| [00_eda.ipynb](./notebooks/00_eda.ipynb) | Basic exploration of the dataset |
+| [01_baseline.ipynb](./notebooks/01_baseline.ipynb) | Baseline (Logistic Regression model) |
+| [02_lr.ipynb](./notebooks/02_lr.ipynb) | Logistic Regression model |
+| [03_rfc.ipynb](./notebooks/03_rfc.ipynb) | Random Forest Classifier model |
+| [04_xgbc.ipynb](./notebooks/04_xgbc.ipynb) | XGBoost Classifier model |
+| [05_performance_assessment.ipynb](./notebooks/05_performance_assessment.ipynb) | Comparison of models |
 
 ## Author
 
